@@ -12,7 +12,7 @@ A machine learning web application that classifies **Email and SMS messages** as
 
 ## 🚀 Live Demo
 
-> Run the app locally (see instructions below) or deploy it on [Streamlit Cloud](https://streamlit.io/cloud).
+> Run the app locally (see instructions below) or [Live Demo](https://email-spams-classifier.streamlit.app/).
 
 ---
 
